@@ -1,0 +1,19 @@
+# sbt / Scala build outputs
+target/
+project/target/
+project/project/
+*.class
+*.log
+
+# IDE & metals
+.bsp/
+.metals/
+.bloop/
+.idea/
+.vscode/
+*.iml
+
+# Local staging & OS files
+staging/
+.DS_Store
+Thumbs.db
